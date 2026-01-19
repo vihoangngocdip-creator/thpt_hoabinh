@@ -1,0 +1,85 @@
+<!DOCTYPE html>
+<html lang="vi">
+<head>
+  <meta charset="UTF-8" />
+  <title>THPT Hòa Bình</title>
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <style>
+    body {margin:0;font-family:'Segoe UI',sans-serif;background:#f4f9ff;color:#0b3558;}
+    header {background:linear-gradient(135deg,#1e90ff,#ffffff);padding:40px;text-align:center;}
+    header img {width:120px;}
+    header h1 {margin:20px 0 0;color:#003366;}
+    .section {padding:60px 10%;}
+    .section h2 {color:#1e90ff;margin-bottom:20px;}
+    .gallery {display:grid;grid-template-columns:repeat(auto-fit,minmax(250px,1fr));gap:15px;margin-top:20px;}
+    .gallery img {width:100%;border-radius:12px;box-shadow:0 4px 10px rgba(0,0,0,0.15);}
+    footer {background:#1e90ff;color:white;text-align:center;padding:30px;}
+    /* login */
+    #loginBox {position:fixed;inset:0;background:rgba(0,0,0,0.6);display:flex;align-items:center;justify-content:center;z-index:9999;}
+    #login {background:white;padding:30px;border-radius:15px;text-align:center;}
+    #login input {padding:10px;width:200px;margin-top:10px;}
+    #login button {margin-top:15px;padding:10px 25px;background:#1e90ff;color:white;border:none;border-radius:8px;cursor:pointer;}
+  </style>
+</head>
+<body>
+
+<div id="loginBox">
+  <div id="login">
+    <h3>Nhập mật khẩu để vào trang</h3>
+    <input type="password" id="pw" placeholder="Mật khẩu" />
+    <br />
+    <button onclick="check()">Vào trang</button>
+    <p id="err" style="color:red"></p>
+  </div>
+</div>
+
+<header>
+  <img src="7f242554-0ac6-4487-8ddf-7d7712d194ed.png" alt="Logo THPT Hòa Bình" />
+  <h1>Trường THPT Hòa Bình</h1>
+  <p>🕊️ Chim bồ câu trắng – Biểu tượng hòa bình, tri thức và khát vọng</p>
+</header>
+
+<section class="section" id="about">
+  <h2>Giới thiệu về nhà trường</h2>
+  <p>Trường THPT Hòa Bình là một trong những ngôi trường có bề dày truyền thống dạy và học, được nhiều thế hệ học sinh tin yêu và tự hào. Trải qua nhiều năm xây dựng và phát triển, nhà trường luôn không ngừng đổi mới phương pháp giảng dạy, nâng cao chất lượng giáo dục toàn diện, lấy học sinh làm trung tâm.</p>
+  <p>Đội ngũ cán bộ, giáo viên giàu kinh nghiệm, tâm huyết với nghề. Nhà trường chú trọng rèn luyện đạo đức, kỹ năng sống, tinh thần trách nhiệm thông qua các hoạt động ngoại khóa, Đoàn – Hội sôi nổi. Cơ sở vật chất ngày càng khang trang, môi trường học tập xanh – sạch – đẹp.</p>
+  <div class="gallery">
+    <img src="93623ab7-5f84-418e-b7a6-038ee7a36fa1.png" />
+    <img src="154911a6-4418-420d-8af1-1bcd29da3194.png" />
+    <img src="b04aff60-b442-4e09-afe9-99bdc36ce1ca.png" />
+  </div>
+</section>
+
+<section class="section" id="activity" style="background:#eaf4ff;">
+  <h2>Hoạt động nổi bật</h2>
+  <p><strong>🌱 Tuổi trẻ THPT Hòa Bình chung tay vì môi trường xanh – sạch – đẹp 🌱</strong></p>
+  <p>Chiều ngày 16/01/2026, đoàn viên thanh niên nhà trường đã ra quân vệ sinh môi trường, quét dọn, thu gom rác thải quanh khuôn viên trường và khu vực xã Vạn Linh.</p>
+  <p>Bên cạnh đó là nhiều hoạt động thiện nguyện: tiếp sức đến trường, quyên góp hỗ trợ học sinh nghèo, học sinh chịu ảnh hưởng bởi thiên tai, lan tỏa tinh thần nhân ái và trách nhiệm xã hội.</p>
+  <div class="gallery">
+    <img src="7c823522-af4b-486d-a833-ed2e4fc8a4b7.png" />
+    <img src="8062c7f7-f464-4dce-9ae0-96cd35acd9d2.png" />
+    <img src="c7a1ca89-7dc4-4f14-ae05-993ef6600709.png" />
+  </div>
+</section>
+
+<section class="section" id="end">
+  <h2>Thông điệp kết</h2>
+  <p>Với bề dày truyền thống xây dựng và phát triển, Trường THPT Hòa Bình luôn khẳng định vị thế là môi trường giáo dục năng động, thân thiện và giàu tính nhân văn. Nhà trường không ngừng đổi mới, chắp cánh ước mơ cho các thế hệ học sinh, đào tạo những công dân trẻ bản lĩnh, nhân ái và sẵn sàng cống hiến cho xã hội.</p>
+</section>
+
+<footer>
+  <p>© Trường THPT Hòa Bình – Niềm tin, tri thức và khát vọng</p>
+</footer>
+
+<script>
+  function check(){
+    if(document.getElementById('pw').value==='1209'){
+      document.getElementById('loginBox').style.display='none';
+    } else {
+      document.getElementById('err').innerText='Sai mật khẩu';
+    }
+  }
+</script>
+
+</body>
+</html>
